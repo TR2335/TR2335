@@ -235,6 +235,8 @@ MedIntel 医疗智能决策与质量中枢，面向住院患者构建 24 小时�
 
 > <sub>义体可以升级，工具也要趁手。</sub>
 
+<img width="100%" src="./assets/skill-tree.svg" alt="Skill tree" />
+
 <table>
 <tr>
 <td width="22%"><strong>Languages</strong></td>
