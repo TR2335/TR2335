@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/TR2335/TR2335/main/assets/hero-neon-skyline-v2.svg" alt="TR2335 neon skyline — Building useful AI in the neon city" />
+<img width="100%" src="./assets/hero-neon-skyline-v3.svg" alt="TR2335 neon skyline — Building useful AI in the neon city" />
 
 <br />
 
@@ -15,9 +15,13 @@
 
 ---
 
+<img width="100%" src="./assets/divider-neon.svg" alt="Neon data stream divider" />
+
 ## 🌆 // 01 · WHOAMI
 
 > <sub>在霓虹夜城里，把 AI 从「能聊天」做成「能完成任务」。</sub>
+
+**AI 应用开发者** —— 专注 **医疗 AI · RAG 知识库 · AI Agent · 本地大模型**，把模型能力落到真实业务流程里：能检索、能调用工具、能被验证、能稳定运行。
 
 <table>
 <tr>
@@ -46,6 +50,10 @@
 </table>
 
 ---
+
+<img width="100%" src="./assets/status-panel.svg" alt="NOW status terminal" />
+
+<img width="100%" src="./assets/divider-neon.svg" alt="Neon data stream divider" />
 
 ## ⚡ // 02 · GIGS · Featured Projects
 
@@ -256,6 +264,18 @@ MedIntel 医疗智能决策与质量中枢，面向住院患者构建 24 小时�
 
 ---
 
+<img width="100%" src="./assets/divider-neon.svg" alt="Neon data stream divider" />
+
+### 🏆 // OPEN SOURCE · 开源与成就
+
+> <sub>不只在自己的街区造东西，也去别人的项目里帮忙修路。</sub>
+
+持续参与开源项目 [BossHunter](https://github.com/shengjidaguai-china/BossHunter) 的开发与维护，累计提交 **102 个 PR**，其中 **83 个已合并**（截至 2026 年 12 月），涵盖功能开发、Bug 修复与体验优化。
+
+<img width="100%" src="./assets/achievements.svg" alt="Achievements and open source contributions" />
+
+<img width="100%" src="./assets/divider-neon.svg" alt="Neon data stream divider" />
+
 ## 📡 // 04 · NIGHT CITY LOG
 
 > <sub>夜城的每一次提交，都会留下信号。</sub>
@@ -289,5 +309,7 @@ MedIntel 医疗智能决策与质量中枢，面向住院患者构建 24 小时�
 🌃 **Build useful AI in the neon city.**
 
 <sub>— TR2335 · 信号不断，继续构建 —</sub>
+
+<img width="100%" src="./assets/footer-neon.svg" alt="Thanks for visiting the neon city" />
 
 </div>
