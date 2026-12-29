@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="公开项目与开源参与">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B1E"/><stop offset="1" stop-color="#0D1233"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF4FD8"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#1B2450" stroke-width="1" opacity=".45"/></pattern>
+<style>.sans{font-family:'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}.mono{font-family:'JetBrains Mono',Consolas,monospace}.body{font-size:15px;fill:#C7CEE8}.tag{font-size:13px;fill:#8FEFFF}</style>
+</defs>
+<rect width="1200" height="560" rx="20" fill="url(#bg)"/><rect width="1200" height="560" rx="20" fill="url(#grid)"/>
+<rect x="28" y="24" width="1144" height="82" rx="14" fill="#0B1026" stroke="#26305E"/>
+<rect x="28" y="24" width="5" height="82" rx="2" fill="url(#bar)"/>
+<text x="56" y="58" class="mono" font-size="15" fill="#00E5FF">// 02 · GIGS</text>
+<text x="56" y="90" class="sans" font-size="27" font-weight="700" fill="#F2F5FF">公开项目 · 开源参与</text>
+<text x="1144" y="72" text-anchor="end" class="sans" font-size="15" fill="#93A0C4">3 张卡片 · 我的公开仓库与参与的开源项目</text>
+<!-- chuank -->
+<g><rect x="28" y="130" width="352" height="394" rx="16" fill="#0D1330" stroke="#2A3770"/><rect x="28" y="130" width="352" height="4" rx="2" fill="#FF4FD8"/>
+<text x="52" y="176" class="sans" font-size="24" font-weight="700" fill="#FFFFFF">📚 chuank</text><text x="356" y="174" text-anchor="end" class="mono" font-size="12" fill="#00E5FF">PUBLIC</text>
+<text x="52" y="206" class="sans" font-size="16" font-weight="600" fill="#FF8FE6">轻量 RAG 检索服务</text>
+<text x="52" y="242" class="sans body"><tspan x="52" dy="0">可独立运行的轻量 RAG 检索服务，</tspan><tspan x="52" dy="27">覆盖多格式文档解析、切块、混合</tspan><tspan x="52" dy="27">检索、重排与带引用的结果输出；</tspan><tspan x="52" dy="27">内置签名与模型网关等能力，探索</tspan><tspan x="52" dy="27">把检索系统从演示原型走向可维护</tspan><tspan x="52" dy="27">服务的完整路径：接口清晰、结果</tspan><tspan x="52" dy="27">可追溯，也方便继续迭代与部署。</tspan></text>
+<line x1="52" y1="452" x2="356" y2="452" stroke="#26305E"/><text x="52" y="478" class="mono tag">Python · RAG · BM25 · FAISS</text><text x="52" y="504" class="mono" font-size="13" fill="#93A0C4">github.com/TR2335/chuank →</text></g>
+<!-- BossHunter -->
+<g><rect x="424" y="130" width="352" height="394" rx="16" fill="#0D1330" stroke="#2A3770"/><rect x="424" y="130" width="352" height="4" rx="2" fill="#00E5FF"/>
+<text x="448" y="176" class="sans" font-size="24" font-weight="700" fill="#FFFFFF">🤖 BossHunter</text><text x="752" y="174" text-anchor="end" class="mono" font-size="12" fill="#00E5FF">OPEN SOURCE</text>
+<text x="448" y="206" class="sans" font-size="16" font-weight="600" fill="#8FEFFF">智能求职 Agent · 参与的开源</text>
+<text x="448" y="242" class="sans body"><tspan x="448" dy="0">参与探索的智能求职 Agent 项目，</tspan><tspan x="448" dy="27">围绕岗位信息处理、任务自动化与</tspan><tspan x="448" dy="27">执行流程展开；为理解 Agent 如何</tspan><tspan x="448" dy="27">连接真实业务、处理多步骤任务与</tspan><tspan x="448" dy="27">异常提供样本，也记录自己在开源</tspan><tspan x="448" dy="27">协作中持续提交、修复与打磨体验</tspan><tspan x="448" dy="27">的实践。</tspan></text>
+<line x1="448" y1="452" x2="752" y2="452" stroke="#26305E"/><text x="448" y="478" class="mono tag">AI Agent · Automation · Workflow</text><text x="448" y="504" class="mono" font-size="13" fill="#93A0C4">github.com/vanDusty/BossHunter →</text></g>
+<!-- local-deep-research -->
+<g><rect x="820" y="130" width="352" height="394" rx="16" fill="#0D1330" stroke="#2A3770"/><rect x="820" y="130" width="352" height="4" rx="2" fill="#B6FF4F"/>
+<text x="844" y="176" class="sans" font-size="22" font-weight="700" fill="#FFFFFF">🔎 local-deep-research</text> 
+<text x="844" y="206" class="sans" font-size="16" font-weight="600" fill="#D2FF9A">本地大模型深度研究 · 参与/关注</text>
+<text x="844" y="242" class="sans body"><tspan x="844" dy="0">关注并参与探索的本地大模型深度</tspan><tspan x="844" dy="27">研究项目，结合多源信息检索与本</tspan><tspan x="844" dy="27">地模型完成资料收集、分析与报告</tspan><tspan x="844" dy="27">生成；强调隐私友好的研究流程，</tspan><tspan x="844" dy="27">探索数据不出本地时，如何获得接</tspan><tspan x="844" dy="27">近云端深度研究的使用体验与可控</tspan><tspan x="844" dy="27">性。</tspan></text>
+<line x1="844" y1="452" x2="1148" y2="452" stroke="#26305E"/><text x="844" y="478" class="mono tag">Local LLMs · Deep Research · Privacy</text><text x="844" y="504" class="mono" font-size="12" fill="#93A0C4">LearningCircuit/local-deep-research →</text></g>
+</svg>
