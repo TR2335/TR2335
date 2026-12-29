@@ -13,111 +13,85 @@
 
 </div>
 
-## 🌆 // WHOAMI
+---
 
-你好，我是 **TR2335**，一名专注于 **AI 应用开发** 的开发者，主要使用 Python 构建能够真正解决实际问题的智能工具。
+## 🌆 // 01 · WHOAMI
 
-我关注 **RAG 检索增强生成、AI Agent、本地大模型与智能信息检索**。相比单纯调用模型接口，我更关心如何把模型、知识库、检索系统和真实业务流程连接起来，让 AI 从“能聊天”进一步走向“能完成任务”。
+> <sub>在霓虹夜城里，把 AI 从「能聊天」做成「能完成任务」。</sub>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="55%" valign="top">
 
-### 🔎 RAG
+你好，我是 **TR2335**，一名专注于 **AI 应用开发**的开发者，主要使用 Python 构建能够真正解决实际问题的智能工具。
 
-知识检索、向量搜索  
-与智能问答
+- **定位**：AI 应用开发者，关注模型与真实业务流程的连接
+- **方向**：RAG 检索增强生成、AI Agent、本地大模型与智能信息检索
+- **正在做的事**：把模型、知识库、检索系统与业务流程串成可落地的智能工具
 
-</td>
-<td width="34%" align="center" valign="top">
-
-### 🤖 AI Agent
-
-任务拆解、工作流  
-与自动化执行
+相比单纯调用模型接口，我更关心系统如何被治理、被验证，并在真实场景中稳定工作。
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="45%" valign="top">
 
-### 🧠 Local LLMs
+**关注领域**
 
-私有、实用  
-可控的本地智能
+- 🔎 **RAG** — 知识检索、向量搜索与智能问答
+- 🤖 **AI Agent** — 任务拆解、工作流与自动化执行
+- 🧠 **Local LLMs** — 私有、实用、可控的本地智能
+- 🏥 **Medical AI** — 临床决策支持与护理协同探索
 
 </td>
 </tr>
 </table>
 
-## ⚡ // GIGS · Featured Projects
+---
+
+## ⚡ // 02 · GIGS · Featured Projects
+
+> <sub>接下的每一单，都在探索 AI 如何进入真实场景。</sub>
+
+#### 🏥 // MEDICAL AI · 医疗智能
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [chuank](https://github.com/TR2335/chuank)
-
-**RAG 检索服务**  
-后端模块 + 前端组件 + 冒烟测试，探索完整的检索增强生成工程实践。
-
-`Python` · `RAG` · `Retrieval`
-
-</td>
 <td width="50%" valign="top">
 
 ### 🔒 MindBridge · 心灵桥梁
 
-**人机协同心理健康辅助平台** *(Private)*  
-面向来访者、疏导师与管理员，集心理自评、情绪记录、AI 多轮疏导、人工预约与危机预警于一体，探索大模型、向量检索与人工服务协同的温度与边界。
+**人机协同心理健康辅助平台**
 
-`Spring Boot` · `Vue 3` · `DeepSeek` · `Chroma` · `Hybrid RAG`
+<sub>🤝 协作者参与 · 🔒 Private</sub>
+
+面向来访者、疏导师与管理员的人机协同心理健康辅助平台，集心理自评、情绪记录、AI 多轮疏导、人工预约与危机预警于一体。系统以向量检索支撑对话上下文，探索大模型、人工服务与安全边界如何协同，为情绪支持提供更连续、更可追溯的陪伴体验。
+
+`Spring Boot` · `Vue` · `Hybrid RAG` · `Vector Search`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔒 MedBridge-Live-CN · 医桥智联
 
-**出院后慢病随访临床 AI 平台** *(Private)*  
-面向中国三甲医院出院后 30 天随访（心衰 + 2 型糖尿病），涵盖居家健康数据沙箱、Playwright + Temporal 随访工作流、双时态药历图谱、PIPL 加密销毁、中文语音多模态与院内大模型成本优化。
+**出院后慢病随访临床 AI 平台**
 
-`FastAPI` · `Next.js` · `Temporal` · `pgvector` · `SGLang`
+<sub>🔒 Private</sub>
 
-</td>
-<td width="50%" valign="top">
+面向医院出院后随访的临床 AI 平台，围绕心衰与 2 型糖尿病等慢病场景，整合居家健康数据、随访工作流与双时态药历图谱。项目探索中文语音多模态、院内大模型与隐私保护的结合，让随访从被动回访走向持续、主动的健康管理。
 
-### [BossHunter](https://github.com/TR2335/BossHunter)
-
-**智能求职 Agent**  
-关注 Agent 工作流、任务拆解与自动化执行。
-
-`Python` · `Agent` · `Automation`
+`TypeScript` · `Multimodal AI` · `FHIR` · `Privacy`
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-
-### [local-deep-research](https://github.com/TR2335/local-deep-research)
-
-**本地大模型深度研究**  
-多源信息检索结合本地模型，探索隐私友好的智能研究流程。
-
-`Python` · `Local LLM` · `Deep Research`
-
-</td>
-</tr>
-</table>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🔒 CareBridge-Live
 
-**居家住院与出院后护理转衔助手** *(Private)*
+**居家住院与出院后护理转衔助手**
 
-整合语音/视觉交互、FHIR 护士收件箱与随访路径，探索住院—居家—随访的连续护理协同。
+<sub>🔒 Private</sub>
+
+面向居家住院与出院后护理转衔的智能助手，整合全双工语音/视觉交互、FHIR 护士收件箱与长期随访路径。项目探索住院、居家与随访之间的连续护理协同，以结构化数据与工作流编排减轻护理团队的沟通与跟进负担。
 
 `FastAPI` · `Next.js` · `FHIR R4` · `Temporal`
 
@@ -126,9 +100,11 @@
 
 ### 🔒 MedicalAgent
 
-**临床决策辅助 Agent** *(Private)*
+**临床决策辅助 Agent**
 
-面向医生提供指南检索、鉴别诊断与风险评估，基于 A2A 与 MCP 探索 Agent 在临床场景中的落地。
+<sub>🔒 Private</sub>
+
+面向医生的临床决策辅助 Agent，围绕指南检索、鉴别诊断与风险评估组织多步推理与工具调用。项目基于 A2A 与 MCP 探索智能体在临床场景中的协作方式，强调证据来源、过程可追溯与医生最终决策的主导地位。
 
 `Python` · `A2A` · `MCP` · `FastAPI`
 
@@ -139,92 +115,179 @@
 
 ### 🔒 CDSS_RAG
 
-**精神科临床决策支持 RAG** *(Private)*
+**临床决策支持 RAG**
 
-面向精神科场景的可追溯检索增强生成系统，强调证据引用与安全校验。
+<sub>🔒 Private</sub>
 
-`Python` · `RAG` · `CDSS`
+面向临床场景的可追溯 RAG 问答系统，以稠密、稀疏与 BM25 混合检索召回医疗知识，并通过重排提升证据相关性。系统叠加输入拦截、Claim 级事实核查与输出校验等安全防护，探索让医疗回答有据可查、风险可控。
+
+`Python` · `RAG` · `Milvus` · `BGE`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔒 chinese-medical-ner
 
-**中文医疗实体识别** *(Private · 协作者)*
+**中文医疗实体识别**
 
-中文医疗文本实体识别与本地资料问答系统，探索医疗 NLP 与本地知识库的结合。
+<sub>🤝 协作者参与 · 🔒 Private</sub>
+
+中文医疗文本实体识别与本地资料问答系统，结合 MacBERT 完成医疗实体抽取，并以混合检索连接本地知识库。项目探索医疗 NLP 与私有化部署的结合，让专业文本既能被结构化理解，也能被快速检索与问答复用。
 
 `MacBERT` · `FastAPI` · `Gradio` · `BGE`
+
+</td>
+</tr>
+</table>
+
+#### 🔎 // RAG & AGENTS · 检索与智能体
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [chuank](https://github.com/TR2335/chuank)
+
+**RAG 检索服务**
+
+<sub>🌐 Public</sub>
+
+可独立运行的轻量 RAG 检索服务，覆盖多格式文档解析、切块、混合检索、重排与带引用的结果输出。项目内置拒答、忠实度评测、安全护栏与模型网关等工程组件，探索检索系统从演示原型走向可治理服务的完整路径。
+
+`Python` · `RAG` · `BM25` · `FAISS`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 KGGraphRAG
+
+**知识图谱增强检索**
+
+<sub>🔒 Private</sub>
+
+安全优先的中医知识图谱与 Agentic GraphRAG 问答系统，将多源医用数据经解析、对齐与安全门禁入库为可追溯图谱。系统以三路混合检索、证据引用与确定性安全防火墙为核心，探索知识图谱在高风险问答中的可信落地。
+
+`Neo4j` · `LangGraph` · `FastAPI` · `GraphRAG`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔒 KGGraphRAG
+### [BossHunter](https://github.com/TR2335/BossHunter)
 
-**知识图谱增强检索** *(Private)*
+**智能求职 Agent**
 
-融合知识图谱与向量检索的 GraphRAG，支持图谱构建与混合检索。
+<sub>⭐ 开源参与 · 🌐 Public</sub>
 
-`Python` · `Neo4j` · `GraphRAG`
+关注并参与探索的智能求职 Agent 项目，围绕岗位信息处理、任务拆解与自动化执行构建工作流。它为理解 Agent 如何连接真实业务流程、处理多步任务与异常情况提供了实践样本，也启发了我在自动化工具方向的持续探索。
+
+`AI Agent` · `Automation` · `Workflow`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔒 ML
+### [local-deep-research](https://github.com/TR2335/local-deep-research)
 
-**机器学习实践** *(Private)*
+**本地大模型深度研究**
 
-机器学习全流程实践，涵盖特征工程、模型训练调参与评估部署。
+<sub>⭐ 开源参与 · 🌐 Public</sub>
 
-`Python` · `Machine Learning`
+关注并参与探索的本地大模型深度研究项目，结合多源信息检索与本地模型完成资料收集、分析与报告生成。项目强调隐私友好的研究流程，探索在数据不出本地的前提下，如何获得接近云端深度研究的使用体验。
+
+`Local LLMs` · `Deep Research` · `Privacy`
 
 </td>
 </tr>
 </table>
 
-## 🦾 // CYBERWARE · Tech Stack
+#### 🧪 // LAB · 实验与实践
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔒 ML
+
+**医疗智能决策与质量中枢**
+
+<sub>🔒 Private</sub>
+
+MedIntel 医疗智能决策与质量中枢，面向住院患者构建 24 小时临床恶化与 30 天再入院双目标风险模型，并提供事件触发评分与风险工作台。系统强调 fail-closed 服务、审计记录、模型解释与漂移监控，探索机器学习在临床安全约束下的工程化落地。
+
+`Python` · `FastAPI` · `scikit-learn` · `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🦾 // 03 · CYBERWARE · Tech Stack
+
+> <sub>义体可以升级，工具也要趁手。</sub>
+
+<table>
+<tr>
+<td width="22%"><strong>Languages</strong></td>
+<td><img src="https://skillicons.dev/icons?i=py,java,ts,js&theme=dark" alt="Python, Java, TypeScript, JavaScript" /></td>
+</tr>
+<tr>
+<td><strong>AI & RAG</strong></td>
+<td><code>RAG</code> <code>GraphRAG</code> <code>BGE</code> <code>LangGraph</code> <code>MCP</code> <code>A2A</code> <code>Local LLMs</code></td>
+</tr>
+<tr>
+<td><strong>Backend</strong></td>
+<td><img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring" /> <code>FastAPI</code> <code>Spring Boot</code> <code>Temporal</code></td>
+</tr>
+<tr>
+<td><strong>Frontend</strong></td>
+<td><img src="https://skillicons.dev/icons?i=vue,ts,js&theme=dark" alt="Vue, TypeScript, JavaScript" /> <code>Next.js</code></td>
+</tr>
+<tr>
+<td><strong>Data & Infra</strong></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode,linux&theme=dark" alt="MySQL, Docker, Git, GitHub, VS Code, Linux" /></td>
+</tr>
+<tr>
+<td><strong>Data Stores</strong></td>
+<td><code>PostgreSQL</code> <code>pgvector</code> <code>Neo4j</code> <code>Milvus</code> <code>Chroma</code> <code>SQLite</code> <code>Redis</code></td>
+</tr>
+</table>
+
+---
+
+## 📡 // 04 · NIGHT CITY LOG
+
+> <sub>夜城的每一次提交，都会留下信号。</sub>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,java,vue,ts,js,spring,mysql,docker,git,github,vscode,linux&theme=dark&perline=12" alt="Python, Java, Vue, TypeScript, JavaScript, Spring, MySQL, Docker, Git, GitHub, VS Code and Linux" />
+<sub>连续贡献 · Contribution streak</sub>
 
-<br />
-<br />
+<img src="https://streak-stats.demolab.com?user=TR2335&theme=tokyonight&hide_border=true&background=0D0221&ring=FF2A6D&fire=FCEE0A&currStreakLabel=FF2A6D" alt="GitHub contribution streak" />
 
-`RAG` &nbsp;·&nbsp; `AI Agent` &nbsp;·&nbsp; `Local LLMs` &nbsp;·&nbsp; `Chroma` &nbsp;·&nbsp; `DeepSeek` &nbsp;·&nbsp; `Vector Search`
+<br/>
+<br/>
+
+<sub>贡献活动 · Contribution activity</sub>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TR2335&theme=tokyo-night&hide_border=true&area=true&bg_color=0D0221&color=FCEE0A&line=FF2A6D&point=05D9E8" alt="GitHub contribution activity graph" />
+
+<br/>
+<br/>
+
+<sub>贡献贪吃蛇 · Contribution snake</sub>
+
+<img src="https://raw.githubusercontent.com/TR2335/TR2335/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
 
 </div>
 
-## 📡 // NIGHT CITY LOG · GitHub Journey
+---
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=TR2335&theme=tokyonight&hide_border=true&background=0D0221&ring=FF2A6D&fire=FCEE0A&currStreakLabel=FF2A6D" alt="GitHub streak stats" />
+🌃 **Build useful AI in the neon city.**
 
-<br />
-<br />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=TR2335&theme=tokyo-night&hide_border=true&area=true&bg_color=0D0221&color=FCEE0A&line=FF2A6D&point=05D9E8" alt="Contribution activity graph" />
-
-<br />
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TR2335/TR2335/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TR2335/TR2335/output/github-contribution-grid-snake.svg" />
-  <img width="96%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/TR2335/TR2335/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
-<div align="center">
-
-<br />
-
-**🌃 Build useful AI in the neon city.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05D9E8,50:FF2A6D,100:0D0221&height=110&section=footer&animation=fadeIn" alt="" />
+<sub>— TR2335 · 信号不断，继续构建 —</sub>
 
 </div>
