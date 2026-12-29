@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05081A"/><stop offset="1" stop-color="#1B1040"/></linearGradient><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#FF8FAD"/><stop offset="1" stop-color="#7FE7EE"/></linearGradient><pattern id="win" width="36" height="40" patternUnits="userSpaceOnUse"><rect x="8" y="10" width="7" height="9" fill="#FFD98A" opacity=".32"/><rect x="23" y="26" width="6" height="8" fill="#7FE7EE" opacity=".24"/></pattern><style>text{font-family:'Segoe UI',Arial,sans-serif}.star{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}.p{animation:rise 6s linear infinite}@keyframes rise{from{transform:translateY(0);opacity:0}20%{opacity:.85}to{transform:translateY(-110px);opacity:0}}</style></defs>
+<rect width="1200" height="300" fill="url(#sky)"/>
+<g fill="#EAF6FF"><circle class="star" cx="120" cy="44" r="2"/><circle class="star" cx="330" cy="30" r="1.6" style="animation-delay:1s"/><circle class="star" cx="880" cy="38" r="2" style="animation-delay:2s"/><circle class="star" cx="1080" cy="70" r="1.6" style="animation-delay:.5s"/></g>
+<circle cx="1060" cy="62" r="24" fill="#FFE9A8" opacity=".9"/><circle cx="1049" cy="54" r="20" fill="#0B1030"/>
+<g fill="#0A0F2B"><rect x="0" y="196" width="150" height="104"/><rect x="140" y="164" width="110" height="136"/><rect x="950" y="172" width="110" height="128"/><rect x="1050" y="202" width="150" height="98"/></g>
+<g fill="url(#win)"><rect x="8" y="204" width="134" height="88"/><rect x="148" y="172" width="94" height="120"/><rect x="958" y="180" width="94" height="112"/><rect x="1058" y="210" width="134" height="82"/></g>
+<text x="600" y="96" text-anchor="middle" font-size="44" font-weight="800" letter-spacing="5" fill="url(#t)">THANKS FOR VISITING</text>
+<text x="600" y="140" text-anchor="middle" font-size="19" fill="#DCE3FF">感谢来访 · 欢迎交流与合作</text>
+<text x="600" y="176" text-anchor="middle" font-size="15" letter-spacing="4" fill="#8FE8EF">SEE YOU IN THE NEON CITY 🌃</text>
+<text x="600" y="216" text-anchor="middle" font-size="16" fill="#A7B0D6">Build useful AI in the neon city. — TR2335 · 信号不断，继续构建</text>
+<g><circle class="p" cx="420" cy="262" r="3" fill="#FF8FAD"/><circle class="p" cx="600" cy="270" r="2.4" fill="#7FE7EE" style="animation-delay:2s"/><circle class="p" cx="780" cy="262" r="3" fill="#9B7BFF" style="animation-delay:4s"/></g>
+<rect x="0" y="284" width="1200" height="3" fill="#FF6B97" opacity=".75"/><rect x="0" y="287" width="1200" height="13" fill="#05081A"/>
+</svg>
