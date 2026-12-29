@@ -109,6 +109,15 @@
 </tr>
 </table>
 
+#### 🔒 // PRIVATE GIGS · 更多隐匿项目
+
+- 🔒 **CareBridge-Live** — 居家住院与出院后护理转衔助手，整合语音/视觉交互、FHIR 护士收件箱与随访路径 · `FastAPI` `Next.js` `FHIR R4` `Temporal` `Private`
+- 🔒 **CDSS_RAG** — 面向精神科临床决策支持的可追溯 RAG 系统，强调证据引用与安全校验 · `Python` `RAG` `CDSS` `Private`
+- 🔒 **chinese-medical-ner**（协作者）— 中文医疗文本实体识别与本地资料问答系统 · `MacBERT` `FastAPI` `Gradio` `BGE` `Private`
+- 🔒 **KGGraphRAG** — 融合知识图谱与向量检索的 GraphRAG，支持图谱构建与混合检索 · `Python` `Neo4j` `GraphRAG` `Private`
+- 🔒 **ML** — 机器学习全流程实践，涵盖特征工程、模型训练调参与评估部署 · `Python` `Machine Learning` `Private`
+- 🔒 **MedicalAgent** — 面向医生的临床决策辅助 Agent，提供指南检索、鉴别诊断与风险评估 · `Python` `A2A` `MCP` `FastAPI` `Private`
+
 ## 🦾 // CYBERWARE · Tech Stack
 
 <div align="center">
