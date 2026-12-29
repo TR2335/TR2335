@@ -21,7 +21,7 @@
 
 <div align="center">
 
-🌐 **公开项目入口** · [chuank](https://github.com/TR2335/chuank) · [BossHunter（上游）](https://github.com/vanDusty/BossHunter) · [local-deep-research（上游）](https://github.com/LearningCircuit/local-deep-research)
+🌐 **公开项目入口** · [chuank](https://github.com/TR2335/chuank) · [BossHunter（上游）](https://github.com/shengjidaguai-china/BossHunter) · [local-deep-research（上游）](https://github.com/LearningCircuit/local-deep-research)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 #### 🤖 参与 / 关注的开源
 
-- **[BossHunter](https://github.com/vanDusty/BossHunter)** — 智能求职 Agent（参与的开源，链接上游）：围绕岗位信息处理、任务自动化与执行流程展开；为理解 Agent 如何连接真实业务、处理多步骤任务与异常提供样本，也记录自己在开源协作中持续提交、修复与打磨体验的实践。`AI Agent · Automation · Workflow`
+- **[BossHunter](https://github.com/shengjidaguai-china/BossHunter)** — 智能求职 Agent（参与的开源，链接上游）：围绕岗位信息处理、任务自动化与执行流程展开；为理解 Agent 如何连接真实业务、处理多步骤任务与异常提供样本，也记录自己在开源协作中持续提交、修复与打磨体验的实践。`AI Agent · Automation · Workflow`
 - **[local-deep-research](https://github.com/LearningCircuit/local-deep-research)** — 本地大模型深度研究（参与 / 关注的开源，链接上游）：结合多源信息检索与本地模型完成资料收集、分析与报告生成；强调隐私友好的研究流程，探索数据不出本地时，如何获得接近云端深度研究的使用体验与可控性。`Local LLMs · Deep Research · Privacy`
 
 </details>
