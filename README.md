@@ -109,14 +109,80 @@
 </tr>
 </table>
 
-#### 🔒 // PRIVATE GIGS · 更多隐匿项目
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🔒 **CareBridge-Live** — 居家住院与出院后护理转衔助手，整合语音/视觉交互、FHIR 护士收件箱与随访路径 · `FastAPI` `Next.js` `FHIR R4` `Temporal` `Private`
-- 🔒 **CDSS_RAG** — 面向精神科临床决策支持的可追溯 RAG 系统，强调证据引用与安全校验 · `Python` `RAG` `CDSS` `Private`
-- 🔒 **chinese-medical-ner**（协作者）— 中文医疗文本实体识别与本地资料问答系统 · `MacBERT` `FastAPI` `Gradio` `BGE` `Private`
-- 🔒 **KGGraphRAG** — 融合知识图谱与向量检索的 GraphRAG，支持图谱构建与混合检索 · `Python` `Neo4j` `GraphRAG` `Private`
-- 🔒 **ML** — 机器学习全流程实践，涵盖特征工程、模型训练调参与评估部署 · `Python` `Machine Learning` `Private`
-- 🔒 **MedicalAgent** — 面向医生的临床决策辅助 Agent，提供指南检索、鉴别诊断与风险评估 · `Python` `A2A` `MCP` `FastAPI` `Private`
+### 🔒 CareBridge-Live
+
+**居家住院与出院后护理转衔助手** *(Private)*
+
+整合语音/视觉交互、FHIR 护士收件箱与随访路径，探索住院—居家—随访的连续护理协同。
+
+`FastAPI` · `Next.js` · `FHIR R4` · `Temporal`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 MedicalAgent
+
+**临床决策辅助 Agent** *(Private)*
+
+面向医生提供指南检索、鉴别诊断与风险评估，基于 A2A 与 MCP 探索 Agent 在临床场景中的落地。
+
+`Python` · `A2A` · `MCP` · `FastAPI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔒 CDSS_RAG
+
+**精神科临床决策支持 RAG** *(Private)*
+
+面向精神科场景的可追溯检索增强生成系统，强调证据引用与安全校验。
+
+`Python` · `RAG` · `CDSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 chinese-medical-ner
+
+**中文医疗实体识别** *(Private · 协作者)*
+
+中文医疗文本实体识别与本地资料问答系统，探索医疗 NLP 与本地知识库的结合。
+
+`MacBERT` · `FastAPI` · `Gradio` · `BGE`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔒 KGGraphRAG
+
+**知识图谱增强检索** *(Private)*
+
+融合知识图谱与向量检索的 GraphRAG，支持图谱构建与混合检索。
+
+`Python` · `Neo4j` · `GraphRAG`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 ML
+
+**机器学习实践** *(Private)*
+
+机器学习全流程实践，涵盖特征工程、模型训练调参与评估部署。
+
+`Python` · `Machine Learning`
+
+</td>
+</tr>
+</table>
 
 ## 🦾 // CYBERWARE · Tech Stack
 
