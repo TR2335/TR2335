@@ -137,9 +137,6 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=TR2335&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub trophies" />
-
-<br />
 <br />
 
 <img src="https://streak-stats.demolab.com?user=TR2335&theme=tokyonight&hide_border=true&background=0B1026&ring=A5B4FC&fire=BB9AF7&currStreakLabel=A5B4FC" alt="GitHub streak stats" />
