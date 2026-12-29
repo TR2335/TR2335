@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="TR2335 — Building useful AI, one project at a time" />
+<img width="100%" src="https://raw.githubusercontent.com/TR2335/TR2335/main/assets/hero.svg" alt="TR2335 — Building useful AI, one project at a time" />
 
 <br />
 
