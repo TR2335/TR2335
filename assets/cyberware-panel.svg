@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="CYBERWARE tech stack">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B1E"/><stop offset="1" stop-color="#121038"/></linearGradient><style>text{font-family:'Segoe UI',Arial,sans-serif}.m{font-family:Consolas,Menlo,monospace}.lab{font-size:16px;fill:#DCE3FF}.sub{font-size:13.5px;fill:#7E8AC0}.bar{transform-origin:left;animation:grow 1.6s ease-out both}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.row{font-size:16.5px;fill:#B9C2E8}.k{font-family:Consolas,Menlo,monospace;font-size:14px;letter-spacing:2px;fill:#8FE8EF}</style></defs>
+<rect width="1200" height="660" fill="url(#bg)"/>
+<rect x="28" y="24" width="1144" height="82" rx="14" fill="#0B1030" stroke="#2B3566"/><rect x="28" y="24" width="8" height="82" rx="4" fill="#9B7BFF"/>
+<text class="m" x="64" y="56" font-size="15" letter-spacing="4" fill="#8FE8EF">// 03 · TECH STACK</text><text x="64" y="92" font-size="30" font-weight="800" letter-spacing="2" fill="#E8ECFF">CYBERWARE <tspan fill="#B9A7FF">· 技能义体</tspan></text>
+<text x="1140" y="74" text-anchor="end" font-size="16" fill="#A7B0D6">义体可以升级，工具也要趁手</text>
+<g>
+<text class="lab" x="56" y="152">RAG / GraphRAG</text><text class="sub" x="56" y="174">混合检索 · 重排 · 证据引用</text><rect x="360" y="138" width="760" height="14" rx="7" fill="#1A2150"/><rect class="bar" x="360" y="138" width="700" height="14" rx="7" fill="#FF6B97"/>
+<text class="lab" x="56" y="212">AI Agent</text><text class="sub" x="56" y="234">A2A · MCP · LangGraph</text><rect x="360" y="198" width="760" height="14" rx="7" fill="#1A2150"/><rect class="bar" x="360" y="198" width="655" height="14" rx="7" fill="#38E1E8" style="animation-delay:.15s"/>
+<text class="lab" x="56" y="272">Python 后端</text><text class="sub" x="56" y="294">FastAPI · 服务治理 · 评测</text><rect x="360" y="258" width="760" height="14" rx="7" fill="#1A2150"/><rect class="bar" x="360" y="258" width="675" height="14" rx="7" fill="#9B7BFF" style="animation-delay:.3s"/>
+<text class="lab" x="56" y="332">Local LLMs</text><text class="sub" x="56" y="354">私有部署 · 模型网关</text><rect x="360" y="318" width="760" height="14" rx="7" fill="#1A2150"/><rect class="bar" x="360" y="318" width="590" height="14" rx="7" fill="#FFD98A" style="animation-delay:.45s"/>
+<text class="lab" x="56" y="392">Medical AI</text><text class="sub" x="56" y="414">FHIR · 临床决策 · 安全护栏</text><rect x="360" y="378" width="760" height="14" rx="7" fill="#1A2150"/><rect class="bar" x="360" y="378" width="625" height="14" rx="7" fill="#FF8FAD" style="animation-delay:.6s"/>
+</g>
+<rect x="28" y="438" width="1144" height="194" rx="16" fill="#0D1233" stroke="#2B3566"/>
+<g><text class="k" x="60" y="476">LANGUAGES</text><text class="row" x="250" y="476">Python · Java · TypeScript · JavaScript</text>
+<text class="k" x="60" y="512">AI &amp; RAG</text><text class="row" x="250" y="512">RAG · GraphRAG · BGE · LangGraph · MCP · A2A · Local LLMs</text>
+<text class="k" x="60" y="548">BACKEND / FRONT</text><text class="row" x="250" y="548">FastAPI · Spring Boot · Temporal　|　Vue · Next.js</text>
+<text class="k" x="60" y="584">DATA &amp; INFRA</text><text class="row" x="250" y="584">PostgreSQL · pgvector · Neo4j · Milvus · Chroma · SQLite · Redis</text>
+<text class="k" x="60" y="614">TOOLS</text><text class="row" x="250" y="614">MySQL · Docker · Git · GitHub · VS Code · Linux</text></g>
+</svg>
