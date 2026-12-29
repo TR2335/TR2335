@@ -11,7 +11,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 @keyframes shoot{0%,72%{transform:translate(0,0);opacity:0}76%{opacity:1}88%{transform:translate(-430px,165px);opacity:0}100%{transform:translate(-430px,165px);opacity:0}}
 .back{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
 .winA{animation:win 5.6s steps(1) infinite}.winB{animation:win 7.4s steps(1) infinite reverse}
-@keyframes win{0%,100%{opacity:.92}38%{opacity:.34}62%{opacity:.78}80%{opacity:.45}}
+@keyframes win{0%,100%{opacity:.66}38%{opacity:.24}62%{opacity:.54}80%{opacity:.32}}
 .beacon{animation:bea 1.7s ease-in-out infinite}.bea2{animation-delay:-.85s}
 @keyframes bea{0%,100%{opacity:.15}50%{opacity:1}}
 .sign{animation:breathe 4.8s ease-in-out infinite}
@@ -40,8 +40,8 @@ text{font-family:Arial,Helvetica,sans-serif}
 <radialGradient id="moong"><stop offset="0" stop-color="#fff7d6"/><stop offset=".72" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f7c873"/></radialGradient>
 <radialGradient id="halog"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
 <linearGradient id="meteor" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/></linearGradient>
-<pattern id="winA" width="30" height="34" patternUnits="userSpaceOnUse"><rect x="5" y="7" width="8" height="11" fill="#fcee0a"/><rect x="19" y="21" width="7" height="10" fill="#05d9e8"/></pattern>
-<pattern id="winB" width="38" height="42" patternUnits="userSpaceOnUse" x="11" y="5"><rect x="6" y="8" width="8" height="11" fill="#ff8fbe"/><rect x="24" y="27" width="7" height="10" fill="#d9f7ff"/></pattern>
+<pattern id="winA" width="48" height="54" patternUnits="userSpaceOnUse"><rect x="7" y="9" width="7" height="10" fill="#fcee0a"/><rect x="31" y="34" width="6" height="9" fill="#05d9e8"/></pattern>
+<pattern id="winB" width="58" height="62" patternUnits="userSpaceOnUse" x="17" y="13"><rect x="8" y="10" width="7" height="10" fill="#ff8fbe"/><rect x="38" y="40" width="6" height="9" fill="#d9f7ff"/></pattern>
 <clipPath id="cityclip"><path d="M0 440V292h72v-54h58v74h48V238h76v62h42V196h86v96h54V252h70v-42h84v86h48V226h78v66h44V188h88v104h52V246h72v-34h80v88h46V232h82v68h42V262h76v178Z"/></clipPath>
 <mask id="moonmask"><rect width="1200" height="440" fill="#fff"/><circle cx="1072" cy="62" r="34" fill="#000"/></mask>
 <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="17"/></filter>
@@ -71,7 +71,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="364" y="74" width="472" height="134" rx="15" fill="none" stroke="#ff5fa2" stroke-width="1" opacity=".32"/>
 <g font-size="82" font-weight="800" letter-spacing="10"><text class="gl1" x="603" y="150" fill="#05d9e8">TR2335</text><text class="gl2" x="603" y="150" fill="#b967ff">TR2335</text><text class="sign" x="603" y="150" fill="url(#nameg)">TR2335</text></g>
 <line x1="438" y1="170" x2="762" y2="170" stroke="url(#frameg)" stroke-width="2" opacity=".8"/>
-<text x="600" y="198" font-size="20" font-weight="700" letter-spacing="4.5" fill="url(#subg)">BUILDING USEFUL AI IN THE NEON CITY</text>
+<text x="600" y="198" font-size="16.5" font-weight="700" letter-spacing="3" fill="url(#subg)">BUILDING USEFUL AI IN THE NEON CITY</text>
 </g>
 <g stroke="#7ddcff" stroke-width="1.4" stroke-linecap="round"><line class="rain" x1="150" y1="120" x2="142" y2="142"/><line class="rain" style="animation-delay:-.4s" x1="330" y1="90" x2="322" y2="112"/><line class="rain" style="animation-delay:-.8s" x1="880" y1="110" x2="872" y2="132"/><line class="rain" style="animation-delay:-.2s" x1="1080" y1="210" x2="1072" y2="232"/><line class="rain" style="animation-delay:-.6s" x1="70" y1="230" x2="62" y2="252"/><line class="rain" style="animation-delay:-1s" x1="1140" y1="80" x2="1132" y2="102"/></g>
 <g><circle class="particle" cx="120" cy="408" r="3" fill="#05d9e8"/><circle class="particle" style="animation-delay:-1.4s" cx="262" cy="414" r="2.4" fill="#ff8fbe"/><circle class="particle" style="animation-delay:-2.8s" cx="430" cy="406" r="3" fill="#fcee0a"/><circle class="particle" style="animation-delay:-4.1s" cx="600" cy="416" r="2.5" fill="#05d9e8"/><circle class="particle" style="animation-delay:-5.3s" cx="772" cy="408" r="3" fill="#ff8fbe"/><circle class="particle" style="animation-delay:-.8s" cx="938" cy="414" r="2.4" fill="#b967ff"/><circle class="particle" style="animation-delay:-3.6s" cx="1090" cy="406" r="3" fill="#05d9e8"/></g>
