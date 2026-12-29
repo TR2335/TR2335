@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-label="Achievements and open source">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.ring{transform-box:fill-box;transform-origin:center;stroke-dasharray:7 7;animation:spin 9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 3.6s ease-in-out infinite}.f2{animation-delay:-.9s}.f3{animation-delay:-1.8s}.f4{animation-delay:-2.7s}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.shine{animation:shine 4.4s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-220px) skewX(-18deg);opacity:0}28%{opacity:.4}62%,100%{transform:translateX(1320px) skewX(-18deg);opacity:0}}
+.spark{animation:spark 2.2s ease-in-out infinite}@keyframes spark{0%,100%{opacity:.15}50%{opacity:1}}
+</style>
+<defs><clipPath id="clip"><rect width="1200" height="196" rx="16"/></clipPath></defs>
+<rect width="1200" height="196" rx="16" fill="#0d0221"/>
+<g clip-path="url(#clip)">
+<g class="float"><rect x="18" y="24" width="402" height="148" rx="16" fill="#150333" stroke="#05d9e8" stroke-width="1.8"/><circle class="ring" cx="92" cy="98" r="42" fill="none" stroke="#05d9e8" stroke-width="2"/><circle cx="92" cy="98" r="34" fill="#0d2b4d"/><text x="92" y="110" text-anchor="middle" font-size="30" font-weight="800" fill="#05d9e8">83</text><text x="152" y="78" font-size="22" font-weight="800" fill="#fff">BossHunter 开源贡献</text><text x="152" y="108" font-size="16" fill="#c9c2f2">累计提交 102 个 PR</text><text x="152" y="134" font-size="16" fill="#8ef6a0">其中 83 个已合并 ✓</text></g>
+<g class="float f2"><rect x="438" y="24" width="226" height="148" rx="16" fill="#150333" stroke="#ff2a6d" stroke-width="1.8"/><circle class="ring" cx="551" cy="82" r="38" fill="none" stroke="#ff8fbe" stroke-width="2"/><text x="551" y="96" text-anchor="middle" font-size="34">🦈</text><text x="551" y="140" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Pull Shark</text><text x="551" y="162" text-anchor="middle" font-size="15" fill="#ff8fbe">× 2</text></g>
+<g class="float f3"><rect x="682" y="24" width="226" height="148" rx="16" fill="#150333" stroke="#fcee0a" stroke-width="1.6"/><circle class="ring" cx="795" cy="82" r="38" fill="none" stroke="#fcee0a" stroke-width="2"/><text x="795" y="96" text-anchor="middle" font-size="34">⚡</text><text x="795" y="140" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Quickdraw</text><text x="795" y="162" text-anchor="middle" font-size="15" fill="#fcee0a">快速出手</text></g>
+<g class="float f4"><rect x="926" y="24" width="256" height="148" rx="16" fill="#150333" stroke="#b967ff" stroke-width="1.8"/><circle class="ring" cx="1054" cy="82" r="38" fill="none" stroke="#b967ff" stroke-width="2"/><text x="1054" y="96" text-anchor="middle" font-size="34">🚀</text><text x="1054" y="140" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">YOLO</text><text x="1054" y="162" text-anchor="middle" font-size="15" fill="#d3a6ff">说干就干</text></g>
+<rect class="shine" x="0" y="-20" width="90" height="240" fill="#fff" opacity=".25"/>
+<g fill="#fff"><circle class="spark" cx="430" cy="36" r="2.4"/><circle class="spark" style="animation-delay:-.7s" cx="672" cy="160" r="2.2"/><circle class="spark" style="animation-delay:-1.4s" cx="916" cy="40" r="2.4"/></g>
+</g>
+</svg>
