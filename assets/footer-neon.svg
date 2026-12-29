@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Thanks for visiting the neon city">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.s{animation:tw 3s ease-in-out infinite}.s2{animation-delay:-1.5s}@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.thanks{animation:breathe 4.6s ease-in-out infinite}@keyframes breathe{0%,100%{filter:drop-shadow(0 0 4px rgba(255,95,162,.45))}50%{filter:drop-shadow(0 0 9px rgba(255,95,162,.65))}}
+.train{animation:train 9s linear infinite}@keyframes train{from{transform:translateX(-360px)}to{transform:translateX(1320px)}}
+.win{animation:win 6s steps(1) infinite}@keyframes win{0%,100%{opacity:.85}45%{opacity:.3}70%{opacity:.65}}
+.wave{fill:none;stroke:#05d9e8;stroke-width:2;stroke-dasharray:8 8;animation:flow 1.4s linear infinite;opacity:.7}@keyframes flow{to{stroke-dashoffset:-32}}
+.p{animation:rise 6s linear infinite;opacity:0}@keyframes rise{0%{transform:translateY(0);opacity:0}18%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+.beacon{animation:bea 1.8s ease-in-out infinite}@keyframes bea{0%,100%{opacity:.15}50%{opacity:1}}
+</style>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0221"/><stop offset="1" stop-color="#2b0a4e"/></linearGradient>
+<linearGradient id="tg" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#ffb3d1"/><stop offset=".5" stop-color="#ff5fa2"/><stop offset="1" stop-color="#05d9e8"/><animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/></linearGradient>
+<pattern id="win" width="44" height="40" patternUnits="userSpaceOnUse"><rect x="7" y="8" width="7" height="9" fill="#fcee0a"/><rect x="28" y="25" width="6" height="8" fill="#05d9e8"/></pattern>
+<clipPath id="city"><path d="M0 240v-62h84v-40h62v52h54v-76h78v58h48v-34h72v-54h84v72h52v-42h76v-62h82v80h50v-36h74v-52h80v68h48v-30h76v-58h82v146Z"/></clipPath>
+</defs>
+<rect width="1200" height="240" fill="url(#sky)"/>
+<g fill="#fff"><circle class="s" cx="70" cy="36" r="1.8"/><circle class="s s2" cx="210" cy="64" r="1.3"/><circle class="s" cx="360" cy="30" r="1.6"/><circle class="s s2" cx="850" cy="38" r="1.7"/><circle class="s" cx="1010" cy="66" r="1.3"/><circle class="s s2" cx="1130" cy="32" r="1.8"/></g>
+<circle cx="1088" cy="52" r="24" fill="#ffe9a8"/><circle cx="1102" cy="42" r="21" fill="#17063a"/>
+<text class="thanks" x="600" y="82" text-anchor="middle" font-size="42" font-weight="800" letter-spacing="5" fill="url(#tg)">THANKS FOR VISITING</text>
+<text x="600" y="116" text-anchor="middle" font-size="17" letter-spacing="3" fill="#c9c2f2">感谢来访 · 欢迎交流与合作 · SEE YOU IN THE NEON CITY 🌃</text>
+<path class="wave" d="M180 134 Q300 120 420 134 T660 134 T900 134 T1140 134"/>
+<path d="M0 240v-62h84v-40h62v52h54v-76h78v58h48v-34h72v-54h84v72h52v-42h76v-62h82v80h50v-36h74v-52h80v68h48v-30h76v-58h82v146Z" fill="#12042e"/>
+<g clip-path="url(#city)"><rect class="win" width="1200" height="240" fill="url(#win)"/></g>
+<circle class="beacon" cx="239" cy="108" r="4" fill="#ff2a6d"/><circle class="beacon" style="animation-delay:-.9s" cx="651" cy="84" r="4" fill="#ff2a6d"/><circle class="beacon" cx="1054" cy="108" r="4" fill="#05d9e8"/>
+<g class="train"><rect x="0" y="214" width="250" height="13" rx="6" fill="#1a0640" stroke="#05d9e8" stroke-width="1.6"/><g fill="#fcee0a"><rect x="14" y="218" width="22" height="6" rx="2"/><rect x="48" y="218" width="22" height="6" rx="2"/><rect x="82" y="218" width="22" height="6" rx="2"/><rect x="116" y="218" width="22" height="6" rx="2"/><rect x="150" y="218" width="22" height="6" rx="2"/><rect x="184" y="218" width="22" height="6" rx="2"/></g><rect x="-70" y="219" width="64" height="3" rx="1.5" fill="#ff2a6d" opacity=".8"/></g>
+<g><circle class="p" cx="150" cy="222" r="2.6" fill="#05d9e8"/><circle class="p" style="animation-delay:-2s" cx="480" cy="226" r="2.4" fill="#ff8fbe"/><circle class="p" style="animation-delay:-4s" cx="820" cy="222" r="2.6" fill="#fcee0a"/></g>
+<rect y="232" width="1200" height="8" fill="#070114"/>
+</svg>
