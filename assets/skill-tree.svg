@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-label="Skill tree">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 5.5s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleX(.06)}38%,86%{transform:scaleX(1)}100%{transform:scaleX(.94)}}
+.shine{animation:shine 3.8s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-160px);opacity:0}30%{opacity:.55}70%,100%{transform:translateX(560px);opacity:0}}
+.node{animation:node 2.4s ease-in-out infinite}@keyframes node{0%,100%{opacity:.45}50%{opacity:1}}
+.card{stroke-dasharray:10 7;animation:dash 3s linear infinite}@keyframes dash{to{stroke-dashoffset:-68}}
+</style>
+<defs>
+<linearGradient id="cyan" x1="0" x2="1"><stop offset="0" stop-color="#05d9e8"/><stop offset="1" stop-color="#2f7bff"/></linearGradient>
+<linearGradient id="pink" x1="0" x2="1"><stop offset="0" stop-color="#b967ff"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#ff8fbe"/><stop offset="1" stop-color="#fcee0a"/></linearGradient>
+<linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#39ff88"/><stop offset="1" stop-color="#05d9e8"/></linearGradient>
+</defs>
+<rect width="1200" height="392" rx="16" fill="#0d0221"/>
+<g>
+<rect class="card" x="18" y="18" width="570" height="170" rx="14" fill="#150333" stroke="#05d9e8" stroke-width="1.6"/>
+<text x="44" y="56" font-size="21" font-weight="800" letter-spacing="2" fill="#05d9e8">◆ AI 应用</text><text x="562" y="56" text-anchor="end" font-size="13" letter-spacing="2" fill="#8f86c9">AI / LLM</text>
+<g font-size="16" fill="#e9e4ff"><text x="44" y="92">RAG 混合检索</text><text x="562" y="92" text-anchor="end" fill="#05d9e8">92</text><text x="44" y="130">Agent 工具调用</text><text x="562" y="130" text-anchor="end" fill="#05d9e8">88</text><text x="44" y="168">医疗 AI · 本地大模型</text><text x="562" y="168" text-anchor="end" fill="#05d9e8">86</text></g>
+<g fill="#24104d"><rect x="44" y="100" width="518" height="9" rx="4.5"/><rect x="44" y="138" width="518" height="9" rx="4.5"/><rect x="44" y="176" width="518" height="9" rx="4.5"/></g>
+<rect class="bar" x="44" y="100" width="477" height="9" rx="4.5" fill="url(#cyan)"/><rect class="bar" style="animation-delay:-.5s" x="44" y="138" width="456" height="9" rx="4.5" fill="url(#cyan)"/><rect class="bar" style="animation-delay:-1s" x="44" y="176" width="446" height="9" rx="4.5" fill="url(#cyan)"/>
+</g>
+<g>
+<rect class="card" x="612" y="18" width="570" height="170" rx="14" fill="#150333" stroke="#ff2a6d" stroke-width="1.6"/>
+<text x="638" y="56" font-size="21" font-weight="800" letter-spacing="2" fill="#ff8fbe">◆ 后端工程</text><text x="1156" y="56" text-anchor="end" font-size="13" letter-spacing="2" fill="#8f86c9">BACKEND</text>
+<g font-size="16" fill="#e9e4ff"><text x="638" y="92">Python / FastAPI</text><text x="1156" y="92" text-anchor="end" fill="#ff8fbe">90</text><text x="638" y="130">Java / Spring Boot</text><text x="1156" y="130" text-anchor="end" fill="#ff8fbe">78</text><text x="638" y="168">API 设计 · 异步任务</text><text x="1156" y="168" text-anchor="end" fill="#ff8fbe">84</text></g>
+<g fill="#24104d"><rect x="638" y="100" width="518" height="9" rx="4.5"/><rect x="638" y="138" width="518" height="9" rx="4.5"/><rect x="638" y="176" width="518" height="9" rx="4.5"/></g>
+<rect class="bar" style="animation-delay:-.25s" x="638" y="100" width="466" height="9" rx="4.5" fill="url(#pink)"/><rect class="bar" style="animation-delay:-.75s" x="638" y="138" width="404" height="9" rx="4.5" fill="url(#pink)"/><rect class="bar" style="animation-delay:-1.25s" x="638" y="176" width="435" height="9" rx="4.5" fill="url(#pink)"/>
+</g>
+<g>
+<rect class="card" x="18" y="204" width="570" height="170" rx="14" fill="#150333" stroke="#fcee0a" stroke-width="1.4"/>
+<text x="44" y="242" font-size="21" font-weight="800" letter-spacing="2" fill="#fcee0a">◆ 前端体验</text><text x="562" y="242" text-anchor="end" font-size="13" letter-spacing="2" fill="#8f86c9">FRONTEND</text>
+<g font-size="16" fill="#e9e4ff"><text x="44" y="278">Vue 3 / TypeScript</text><text x="562" y="278" text-anchor="end" fill="#fcee0a">84</text><text x="44" y="316">Next.js / React</text><text x="562" y="316" text-anchor="end" fill="#fcee0a">80</text><text x="44" y="354">数据可视化 · 交互动效</text><text x="562" y="354" text-anchor="end" fill="#fcee0a">78</text></g>
+<g fill="#24104d"><rect x="44" y="286" width="518" height="9" rx="4.5"/><rect x="44" y="324" width="518" height="9" rx="4.5"/><rect x="44" y="362" width="518" height="9" rx="4.5"/></g>
+<rect class="bar" style="animation-delay:-.4s" x="44" y="286" width="435" height="9" rx="4.5" fill="url(#gold)"/><rect class="bar" style="animation-delay:-.9s" x="44" y="324" width="414" height="9" rx="4.5" fill="url(#gold)"/><rect class="bar" style="animation-delay:-1.4s" x="44" y="362" width="404" height="9" rx="4.5" fill="url(#gold)"/>
+</g>
+<g>
+<rect class="card" x="612" y="204" width="570" height="170" rx="14" fill="#150333" stroke="#39ff88" stroke-width="1.4"/>
+<text x="638" y="242" font-size="21" font-weight="800" letter-spacing="2" fill="#39ff88">◆ 数据与部署</text><text x="1156" y="242" text-anchor="end" font-size="13" letter-spacing="2" fill="#8f86c9">DATA / DEVOPS</text>
+<g font-size="16" fill="#e9e4ff"><text x="638" y="278">PostgreSQL / pgvector</text><text x="1156" y="278" text-anchor="end" fill="#39ff88">84</text><text x="638" y="316">Chroma / Milvus 向量检索</text><text x="1156" y="316" text-anchor="end" fill="#39ff88">85</text><text x="638" y="354">Redis · Docker</text><text x="1156" y="354" text-anchor="end" fill="#39ff88">82</text></g>
+<g fill="#24104d"><rect x="638" y="286" width="518" height="9" rx="4.5"/><rect x="638" y="324" width="518" height="9" rx="4.5"/><rect x="638" y="362" width="518" height="9" rx="4.5"/></g>
+<rect class="bar" style="animation-delay:-.6s" x="638" y="286" width="435" height="9" rx="4.5" fill="url(#green)"/><rect class="bar" style="animation-delay:-1.1s" x="638" y="324" width="440" height="9" rx="4.5" fill="url(#green)"/><rect class="bar" style="animation-delay:-1.6s" x="638" y="362" width="425" height="9" rx="4.5" fill="url(#green)"/>
+</g>
+<circle class="node" cx="600" cy="196" r="6" fill="#ff2a6d"/><circle class="node" style="animation-delay:-1.2s" cx="600" cy="196" r="3" fill="#fff"/>
+</svg>
