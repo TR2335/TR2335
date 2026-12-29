@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="TR2335 neon skyline — Building useful AI in the neon city">
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.s1{animation:tw 2.6s ease-in-out infinite}.s2{animation:tw 3.8s ease-in-out infinite;animation-delay:-1.3s}.s3{animation:tw 5.2s ease-in-out infinite;animation-delay:-2.6s}
+@keyframes tw{0%,100%{opacity:.18}50%{opacity:1}}
+.aurora{animation:aur 11s ease-in-out infinite alternate}
+@keyframes aur{from{transform:translateX(-34px) skewX(-4deg);opacity:.42}to{transform:translateX(42px) skewX(4deg);opacity:.75}}
+.halo{transform-origin:1048px 80px;animation:halo 4.6s ease-in-out infinite}
+@keyframes halo{0%,100%{transform:scale(1);opacity:.38}50%{transform:scale(1.18);opacity:.62}}
+.shoot{opacity:0;animation:shoot 8s linear infinite}.sh2{animation-delay:-3.4s;animation-duration:11s}.sh3{animation-delay:-6.2s;animation-duration:13s}
+@keyframes shoot{0%,72%{transform:translate(0,0);opacity:0}76%{opacity:1}88%{transform:translate(-430px,165px);opacity:0}100%{transform:translate(-430px,165px);opacity:0}}
+.back{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+.winA{animation:win 5.6s steps(1) infinite}.winB{animation:win 7.4s steps(1) infinite reverse}
+@keyframes win{0%,100%{opacity:.92}38%{opacity:.34}62%{opacity:.78}80%{opacity:.45}}
+.beacon{animation:bea 1.7s ease-in-out infinite}.bea2{animation-delay:-.85s}
+@keyframes bea{0%,100%{opacity:.15}50%{opacity:1}}
+.sign{animation:breathe 4.8s ease-in-out infinite}
+@keyframes breathe{0%,100%{filter:drop-shadow(0 0 5px rgba(255,95,162,.48)) drop-shadow(0 0 15px rgba(255,42,109,.24))}50%{filter:drop-shadow(0 0 8px rgba(255,95,162,.68)) drop-shadow(0 0 22px rgba(255,42,109,.36))}}
+.frame{stroke-dasharray:14 9;animation:dash 2.8s linear infinite}@keyframes dash{to{stroke-dashoffset:-92}}
+.gl1{opacity:0;animation:gl1 6.5s steps(1) infinite}.gl2{opacity:0;animation:gl2 6.5s steps(1) infinite}
+@keyframes gl1{0%,91%,96%,100%{transform:translate(0,0);opacity:0}92%{transform:translate(-3px,1px);opacity:.55}94%{transform:translate(2px,-1px);opacity:.4}}
+@keyframes gl2{0%,91%,96%,100%{transform:translate(0,0);opacity:0}92%{transform:translate(3px,-1px);opacity:.5}94%{transform:translate(-2px,1px);opacity:.35}}
+.rot{opacity:0;animation:rot 12s ease-in-out infinite}.r2{animation-delay:-9s}.r3{animation-delay:-6s}.r4{animation-delay:-3s}
+@keyframes rot{0%,2%{opacity:0;transform:translateY(7px)}7%,21%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-7px)}}
+.neonline{stroke-dasharray:7 7;animation:dash 1.5s linear infinite}
+.particle{animation:rise 6.5s linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:0}14%{opacity:.95}84%{opacity:.7}100%{transform:translateY(-245px);opacity:0}}
+.rain{animation:rain 1.15s linear infinite;opacity:0}
+@keyframes rain{0%{transform:translate(0,-28px);opacity:0}22%{opacity:.5}100%{transform:translate(-34px,112px);opacity:0}}
+.scan{animation:scan 7.5s ease-in-out infinite}@keyframes scan{0%,100%{transform:translateY(-18px);opacity:0}14%{opacity:.55}50%{transform:translateY(210px);opacity:.34}86%{opacity:.5}96%{transform:translateY(438px);opacity:0}}
+.streak{animation:streak 3.4s linear infinite}.st2{animation-delay:-1.7s;animation-duration:4.6s}
+@keyframes streak{from{transform:translateX(-340px);opacity:0}14%{opacity:1}86%{opacity:1}to{transform:translateX(1320px);opacity:0}}
+.flick{animation:flick 5s steps(1) infinite}@keyframes flick{0%,100%{opacity:1}91%{opacity:1}92%{opacity:.35}93%{opacity:1}95%{opacity:.55}96%{opacity:1}}
+</style>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05001a"/><stop offset=".48" stop-color="#160538"/><stop offset=".8" stop-color="#2b0a4e"/><stop offset="1" stop-color="#0d0221"/></linearGradient>
+<linearGradient id="nameg" x1="0" x2="1"><stop offset="0" stop-color="#ffb3d1"/><stop offset=".48" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+<linearGradient id="subg" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#05d9e8"/><stop offset=".45" stop-color="#b967ff"/><stop offset=".75" stop-color="#ff5fa2"/><stop offset="1" stop-color="#fcee0a"/><animate attributeName="x1" values="0;1;0" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="frameg" x1="0" x2="1"><stop offset="0" stop-color="#05d9e8"/><stop offset=".5" stop-color="#b967ff"/><stop offset="1" stop-color="#ff2a6d"/></linearGradient>
+<radialGradient id="moong"><stop offset="0" stop-color="#fff7d6"/><stop offset=".72" stop-color="#ffe9a8"/><stop offset="1" stop-color="#f7c873"/></radialGradient>
+<radialGradient id="halog"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="meteor" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/></linearGradient>
+<pattern id="winA" width="30" height="34" patternUnits="userSpaceOnUse"><rect x="5" y="7" width="8" height="11" fill="#fcee0a"/><rect x="19" y="21" width="7" height="10" fill="#05d9e8"/></pattern>
+<pattern id="winB" width="38" height="42" patternUnits="userSpaceOnUse" x="11" y="5"><rect x="6" y="8" width="8" height="11" fill="#ff8fbe"/><rect x="24" y="27" width="7" height="10" fill="#d9f7ff"/></pattern>
+<clipPath id="cityclip"><path d="M0 440V292h72v-54h58v74h48V238h76v62h42V196h86v96h54V252h70v-42h84v86h48V226h78v66h44V188h88v104h52V246h72v-34h80v88h46V232h82v68h42V262h76v178Z"/></clipPath>
+<mask id="moonmask"><rect width="1200" height="440" fill="#fff"/><circle cx="1072" cy="62" r="34" fill="#000"/></mask>
+<filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="17"/></filter>
+</defs>
+<rect width="1200" height="440" fill="url(#sky)"/>
+<g class="aurora" filter="url(#blur)"><path d="M-60 118 C240 38 430 150 700 72 C920 10 1080 92 1270 34 L1270 112 C1010 178 820 92 560 152 C330 204 120 142 -60 188Z" fill="#05d9e8" opacity=".2"/><path d="M-40 168 C280 92 520 190 790 116 C980 66 1110 132 1260 92 L1260 150 C1010 214 780 142 500 196 C300 232 110 186 -40 222Z" fill="#ff2a6d" opacity=".16"/></g>
+<g fill="#fff"><circle class="s1" cx="42" cy="44" r="1.8"/><circle class="s2" cx="118" cy="96" r="1.3"/><circle class="s3" cx="176" cy="34" r="2.2"/><circle class="s1" cx="248" cy="128" r="1.4"/><circle class="s2" cx="322" cy="58" r="1.9"/><circle class="s3" cx="396" cy="108" r="1.2"/><circle class="s1" cx="466" cy="38" r="1.6"/><circle class="s2" cx="538" cy="88" r="1.2"/><circle class="s3" cx="612" cy="30" r="2"/><circle class="s1" cx="686" cy="112" r="1.4"/><circle class="s2" cx="752" cy="52" r="1.8"/><circle class="s3" cx="826" cy="96" r="1.2"/><circle class="s1" cx="896" cy="36" r="1.6"/><circle class="s2" cx="962" cy="132" r="1.3"/><circle class="s1" cx="1138" cy="150" r="1.7"/><circle class="s3" cx="1164" cy="52" r="1.3"/><circle class="s2" cx="84" cy="178" r="1.2"/><circle class="s3" cx="212" cy="176" r="1.5"/><circle class="s1" cx="356" cy="162" r="1.1"/><circle class="s2" cx="842" cy="168" r="1.4"/><circle class="s3" cx="1018" cy="196" r="1.2"/></g>
+<g fill="#aef4ff"><circle class="s2" cx="70" cy="132" r="1.1"/><circle class="s3" cx="292" cy="92" r="1.1"/><circle class="s1" cx="506" cy="142" r="1.1"/><circle class="s2" cx="724" cy="150" r="1.1"/><circle class="s3" cx="930" cy="74" r="1.1"/><circle class="s1" cx="1096" cy="214" r="1.1"/></g>
+<g stroke="#fff" stroke-width="1.4" opacity=".9"><path class="s1" d="M176 24v20M166 34h20"/><path class="s2" d="M612 20v20M602 30h20"/><path class="s3" d="M896 26v20M886 36h20"/></g>
+<circle class="halo" cx="1048" cy="80" r="82" fill="url(#halog)"/>
+<g mask="url(#moonmask)"><circle cx="1048" cy="80" r="39" fill="url(#moong)"/><circle cx="1032" cy="66" r="6" fill="#e8bd72" opacity=".55"/><circle cx="1044" cy="96" r="4.5" fill="#e8bd72" opacity=".5"/><circle cx="1022" cy="88" r="3.4" fill="#e8bd72" opacity=".45"/></g>
+<g stroke-linecap="round"><g class="shoot"><line x1="930" y1="38" x2="1012" y2="8" stroke="url(#meteor)" stroke-width="3"/><circle cx="930" cy="38" r="3" fill="#fff"/></g><g class="shoot sh2"><line x1="620" y1="26" x2="684" y2="2" stroke="url(#meteor)" stroke-width="2.4"/><circle cx="620" cy="26" r="2.4" fill="#fff"/></g><g class="shoot sh3"><line x1="1120" y1="150" x2="1192" y2="124" stroke="url(#meteor)" stroke-width="2.6"/><circle cx="1120" cy="150" r="2.6" fill="#fff"/></g></g>
+<path d="M0 330 L150 252 L300 318 L452 238 L620 322 L790 248 L950 326 L1080 266 L1200 318 V440 H0Z" fill="#12042e" opacity=".78"/>
+<g class="back" fill="#1a0640"><path d="M-20 440V318h70v-62h54v52h62V246h70v70h58V282h76v-88h64v108h66V262h74v58h58V226h78v86h62V276h72v-70h66v104h64V254h76v64h58V292h72v148Z"/></g>
+<path d="M0 440V292h72v-54h58v74h48V238h76v62h42V196h86v96h54V252h70v-42h84v86h48V226h78v66h44V188h88v104h52V246h72v-34h80v88h46V232h82v68h42V262h76v178Z" fill="#150333"/>
+<g clip-path="url(#cityclip)"><rect class="winA" width="1200" height="440" fill="url(#winA)"/><rect class="winB" width="1200" height="440" fill="url(#winB)"/><rect y="392" width="1200" height="48" fill="#0d0221" opacity=".55"/></g>
+<g fill="none" stroke-width="2"><path d="M72 292V238h58M178 312V238h76M296 300V196h86M506 252v-42h84M716 292V226h78M848 292V188h88M988 300v-88h80M1114 300V232h82" stroke="#05d9e8" opacity=".5"/><path d="M0 292h72M254 300h42M436 292h54M590 296h48M794 292h44M936 292h52M1068 300h46" stroke="#ff2a6d" opacity=".55"/></g>
+<g stroke="#8f7bff" stroke-width="2"><line x1="339" y1="196" x2="339" y2="158"/><line x1="892" y1="188" x2="892" y2="146"/><line x1="1028" y1="212" x2="1028" y2="178"/></g>
+<g fill="#ff2a6d"><circle class="beacon" cx="339" cy="154" r="4.5"/><circle class="beacon bea2" cx="892" cy="142" r="4.5"/><circle class="beacon" cx="1028" cy="174" r="4" fill="#05d9e8"/></g>
+<g><rect x="86" y="318" width="150" height="48" rx="7" fill="#0d0221" fill-opacity=".88" stroke="#05d9e8" stroke-width="2"/><rect class="neonline" x="92" y="324" width="138" height="36" rx="5" fill="none" stroke="#ff2a6d" stroke-width="1.4"/><g text-anchor="middle" font-size="21" font-weight="700" letter-spacing="2"><text class="rot" x="161" y="350" fill="#05d9e8">RAG</text><text class="rot r2" x="161" y="350" fill="#fcee0a">AGENT</text><text class="rot r3" x="161" y="350" fill="#ff8fbe" font-size="16">MEDICAL AI</text><text class="rot r4" x="161" y="350" fill="#b967ff" font-size="16">LOCAL LLM</text></g></g>
+<g><rect x="964" y="316" width="150" height="48" rx="7" fill="#0d0221" fill-opacity=".88" stroke="#ff2a6d" stroke-width="2"/><text class="flick" x="1039" y="348" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="3" fill="#ff8fbe">NEON CITY</text></g>
+<g><rect x="1036" y="232" width="42" height="76" rx="6" fill="#0d0221" fill-opacity=".85" stroke="#fcee0a" stroke-width="1.6"/><text x="1057" y="260" text-anchor="middle" font-size="19" font-weight="700" fill="#fcee0a">夜</text><text x="1057" y="290" text-anchor="middle" font-size="19" font-weight="700" fill="#fcee0a">城</text></g>
+<g><rect x="126" y="250" width="40" height="58" rx="6" fill="#0d0221" fill-opacity=".85" stroke="#b967ff" stroke-width="1.6"/><text x="146" y="287" text-anchor="middle" font-size="19" font-weight="700" fill="#d3a6ff">AI</text></g>
+<g text-anchor="middle">
+<rect x="352" y="62" width="496" height="158" rx="20" fill="#0d0221" fill-opacity=".58"/>
+<rect class="frame" x="352" y="62" width="496" height="158" rx="20" fill="none" stroke="url(#frameg)" stroke-width="2.2" opacity=".85"/>
+<rect x="364" y="74" width="472" height="134" rx="15" fill="none" stroke="#ff5fa2" stroke-width="1" opacity=".32"/>
+<g font-size="82" font-weight="800" letter-spacing="10"><text class="gl1" x="603" y="150" fill="#05d9e8">TR2335</text><text class="gl2" x="603" y="150" fill="#b967ff">TR2335</text><text class="sign" x="603" y="150" fill="url(#nameg)">TR2335</text></g>
+<line x1="438" y1="170" x2="762" y2="170" stroke="url(#frameg)" stroke-width="2" opacity=".8"/>
+<text x="600" y="198" font-size="20" font-weight="700" letter-spacing="4.5" fill="url(#subg)">BUILDING USEFUL AI IN THE NEON CITY</text>
+</g>
+<g stroke="#7ddcff" stroke-width="1.4" stroke-linecap="round"><line class="rain" x1="150" y1="120" x2="142" y2="142"/><line class="rain" style="animation-delay:-.4s" x1="330" y1="90" x2="322" y2="112"/><line class="rain" style="animation-delay:-.8s" x1="880" y1="110" x2="872" y2="132"/><line class="rain" style="animation-delay:-.2s" x1="1080" y1="210" x2="1072" y2="232"/><line class="rain" style="animation-delay:-.6s" x1="70" y1="230" x2="62" y2="252"/><line class="rain" style="animation-delay:-1s" x1="1140" y1="80" x2="1132" y2="102"/></g>
+<g><circle class="particle" cx="120" cy="408" r="3" fill="#05d9e8"/><circle class="particle" style="animation-delay:-1.4s" cx="262" cy="414" r="2.4" fill="#ff8fbe"/><circle class="particle" style="animation-delay:-2.8s" cx="430" cy="406" r="3" fill="#fcee0a"/><circle class="particle" style="animation-delay:-4.1s" cx="600" cy="416" r="2.5" fill="#05d9e8"/><circle class="particle" style="animation-delay:-5.3s" cx="772" cy="408" r="3" fill="#ff8fbe"/><circle class="particle" style="animation-delay:-.8s" cx="938" cy="414" r="2.4" fill="#b967ff"/><circle class="particle" style="animation-delay:-3.6s" cx="1090" cy="406" r="3" fill="#05d9e8"/></g>
+<rect y="404" width="1200" height="36" fill="#070114"/>
+<g stroke="#3b1470" stroke-width="1.4"><path d="M0 416h1200M0 430h1200M120 404L40 440M330 404L290 440M540 404L530 440M750 404L770 440M960 404L1010 440"/></g>
+<rect class="streak" x="0" y="410" width="210" height="4" rx="2" fill="#05d9e8" opacity=".85"/>
+<rect class="streak st2" x="0" y="424" width="260" height="4" rx="2" fill="#ff2a6d" opacity=".8"/>
+<rect class="scan" width="1200" height="3" fill="#aef4ff" opacity=".4"/>
+<rect x="1" y="1" width="1198" height="438" rx="18" fill="none" stroke="#3b1470" stroke-width="2"/>
+</svg>
